@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+scripts/
+deploy/
+.homepage-main.bundle
+.publish-staging/

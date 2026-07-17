@@ -1,0 +1,18 @@
+{
+  "name": "Invoxa CRM",
+  "short_name": "Invoxa",
+  "description": "Fully offline CRM for small businesses",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0c1218",
+  "theme_color": "#0c1218",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

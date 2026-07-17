@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Features — Invoxa CRM Offline Customer Management</title>
+  <meta name="description" content="Invoxa CRM features: customer records, interaction timeline, local reminders, attachments, CSV import/export, intranet LAN mode, AES-256 vault, and ECDSA licenses.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://invoxatool.com/features.html">
+  <link rel="alternate" hreflang="en" href="https://invoxatool.com/features.html">
+  <link rel="alternate" hreflang="x-default" href="https://invoxatool.com/features.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://invoxatool.com/features.html">
+  <meta property="og:title" content="Features — Invoxa CRM">
+  <meta property="og:description" content="Offline customer management, LAN sharing, encrypted vault, and CSV tools for small businesses.">
+  <meta property="og:image" content="https://invoxatool.com/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Features — Invoxa CRM">
+  <meta name="twitter:description" content="Offline customer management, LAN sharing, encrypted vault, and CSV tools.">
+  <meta name="twitter:image" content="https://invoxatool.com/img/og-cover.png">
+  <link rel="preload" href="/fonts/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/8vIH7w4qzmVxm2BL9G78HEY.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css?v=20260717">
+  <link rel="stylesheet" href="/css/styles.css?v=20260717">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://invoxatool.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://invoxatool.com/features.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img class="brand__mark" src="/img/logo.svg" width="32" height="32" alt="">Invoxa CRM</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+      <div class="nav__panel" id="nav-panel">
+        <ul class="nav__links">
+          <li><a href="/features.html" aria-current="page">Features</a></li>
+          <li><a href="/security.html">Security</a></li>
+          <li><a href="/pricing.html">Pricing</a></li>
+          <li><a href="/docs.html">Docs</a></li>
+          <li><a href="/support.html">Support</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a class="btn btn--ghost" href="/download.html">Download</a>
+          <a class="btn btn--primary" href="/pricing.html">Buy</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Features</li>
+          </ol>
+        </nav>
+        <h1>Features built for offline work</h1>
+        <p>Invoxa CRM covers the CRM jobs small businesses run daily — without forcing you onto someone else’s cloud.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container prose">
+        <h2 id="customers">Customer management</h2>
+        <p>Store name, phone, email, company, address, tags, and notes. Search and filter the list so the right account is one keystroke away. Tags help segment trade partners, VIP clients, or regional accounts.</p>
+
+        <h2 id="timeline">Interaction timeline</h2>
+        <p>Every follow-up sits on a customer timeline — calls, meetings, and free-text notes with timestamps. Context stays attached to the account instead of disappearing into chat apps.</p>
+
+        <h2 id="reminders">Reminder system</h2>
+        <p>Schedule local desktop notifications for next steps. Reminders run on the device; you do not need an always-on SaaS worker to nudge a follow-up.</p>
+
+        <h2 id="attachments">File attachments</h2>
+        <p>Attach contracts, quotes, and images to a customer. Files stay on disk (and with the host in intranet mode). When the vault is enabled, attachment packs are encrypted with the same passphrase workflow as the database.</p>
+
+        <h2 id="import-export">Import &amp; export</h2>
+        <p>Import customers from CSV (template available in Settings). Export with passphrase confirmation when encryption is on — so backups remain intentional. Spreadsheet round-trips keep you portable if you ever leave the product.</p>
+
+        <h2 id="intranet">Intranet mode</h2>
+        <p>One machine runs as Host and serves the shared database on your LAN. Clients connect with a bearer token. Optional IP / CIDR whitelist limits which offices can reach the host. No public internet and no rented server are required for day-to-day sharing.</p>
+
+        <h2 id="encryption">Data encryption</h2>
+        <p>Enable the vault with a passphrase. Invoxa derives keys with Argon2id and seals the SQLite database with AES-256-GCM. At rest you keep encrypted artifacts — not a permanently open plaintext file.</p>
+
+        <h2 id="licensing">Licensing</h2>
+        <p>Trial allows up to 10 customers (including CSV import). Production licenses are ECDSA-signed <code>.lic</code> files. Tiers map to seats and whether LAN mode is allowed — Standalone, Team (5), Large Team (25), or Enterprise.</p>
+
+        <h2 id="i18n">Languages</h2>
+        <p>The desktop app ships with English, Simplified Chinese, Traditional Chinese, Spanish, German, and French UI strings.</p>
+
+        <p><a class="btn btn--primary" href="/download.html">Download trial</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/"><img class="brand__mark" src="/img/logo.svg" width="32" height="32" alt="">Invoxa CRM</a>
+          <p>A fully offline, secure, lightweight CRM for small businesses.</p>
+        </div>
+        <div>
+          <h2>Product</h2>
+          <ul>
+            <li><a href="/features.html">Features</a></li>
+            <li><a href="/security.html">Security</a></li>
+            <li><a href="/pricing.html">Pricing</a></li>
+            <li><a href="/download.html">Download</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Resources</h2>
+          <ul>
+            <li><a href="/docs.html">Documentation</a></li>
+            <li><a href="/support.html">Support &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy.html">Privacy policy</a></li>
+            <li><a href="/terms.html">Terms of use</a></li>
+            <li><a href="mailto:support@invoxatool.com">support@invoxatool.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Invoxa. All rights reserved.</p>
+        <p>invoxatool.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/main.js?v=20260717" defer></script>
+</body>
+</html>

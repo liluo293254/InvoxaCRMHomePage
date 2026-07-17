@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Documentation — Install, Intranet &amp; Backup | Invoxa CRM</title>
+  <meta name="description" content="Invoxa CRM documentation: installation, everyday usage, intranet host/client setup, licensing, data backup, and FAQ for the offline CRM.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://invoxatool.com/docs.html">
+  <link rel="alternate" hreflang="en" href="https://invoxatool.com/docs.html">
+  <link rel="alternate" hreflang="x-default" href="https://invoxatool.com/docs.html">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://invoxatool.com/docs.html">
+  <meta property="og:title" content="Documentation — Invoxa CRM">
+  <meta property="og:description" content="Install, use, share on LAN, license, and back up Invoxa CRM.">
+  <meta property="og:image" content="https://invoxatool.com/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Documentation — Invoxa CRM">
+  <meta name="twitter:description" content="Install, intranet, licensing, and backup guides.">
+  <meta name="twitter:image" content="https://invoxatool.com/img/og-cover.png">
+  <link rel="preload" href="/fonts/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/8vIH7w4qzmVxm2BL9G78HEY.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css?v=20260717">
+  <link rel="stylesheet" href="/css/styles.css?v=20260717">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Invoxa CRM Documentation",
+    "description": "Installation, usage, intranet mode, licensing, and backup for Invoxa CRM.",
+    "author": { "@type": "Organization", "name": "Invoxa" },
+    "publisher": { "@type": "Organization", "name": "Invoxa", "logo": { "@type": "ImageObject", "url": "https://invoxatool.com/img/logo.svg" } },
+    "mainEntityOfPage": "https://invoxatool.com/docs.html",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img class="brand__mark" src="/img/logo.svg" width="32" height="32" alt="">Invoxa CRM</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+      <div class="nav__panel" id="nav-panel">
+        <ul class="nav__links">
+          <li><a href="/features.html">Features</a></li>
+          <li><a href="/security.html">Security</a></li>
+          <li><a href="/pricing.html">Pricing</a></li>
+          <li><a href="/docs.html" aria-current="page">Docs</a></li>
+          <li><a href="/support.html">Support</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a class="btn btn--ghost" href="/download.html">Download</a>
+          <a class="btn btn--primary" href="/pricing.html">Buy</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Docs</li>
+          </ol>
+        </nav>
+        <h1>Documentation</h1>
+        <p>Get Invoxa CRM installed, encrypted, shared on your LAN, and backed up.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container prose">
+        <nav class="doc-toc" aria-label="Documentation contents">
+          <h2>On this page</h2>
+          <ol>
+            <li><a href="#install">Installation</a></li>
+            <li><a href="#usage">Everyday usage</a></li>
+            <li><a href="#intranet">Intranet mode</a></li>
+            <li><a href="#license">Licensing</a></li>
+            <li><a href="#backup">Data backup</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="install">1. Installation</h2>
+        <p>Download the installer for your OS from the <a href="/download.html">download page</a>. On first launch, Invoxa requires a vault passphrase — the app is not usable without encryption enabled. Choose a passphrase you can store in a password manager.</p>
+
+        <h2 id="usage">2. Everyday usage</h2>
+        <ul>
+          <li>Create customers with contact fields and tags.</li>
+          <li>Add interactions on the timeline; set reminders when you need a nudge.</li>
+          <li>Attach files to a customer when you store contracts or quotes.</li>
+          <li>Use Settings to download a CSV template, import contacts, or export (passphrase confirmed when the vault is on).</li>
+          <li>Lock the vault when stepping away; unlock to continue.</li>
+        </ul>
+
+        <h2 id="intranet">3. Intranet mode</h2>
+        <ol>
+          <li>On the Host machine, enable Host mode and note the LAN address / port.</li>
+          <li>Copy the bearer token into client machines (Settings → Client).</li>
+          <li>Optionally restrict peers with an IP or CIDR whitelist.</li>
+          <li>Clients connect only on the LAN — no public internet required.</li>
+        </ol>
+        <p>Team tiers unlock LAN mode. Standalone licenses remain single-device offline.</p>
+
+        <h2 id="license">4. Licensing</h2>
+        <p>Without a license you can create up to <strong>10 customers</strong> (CSV import counts). After purchase you receive a signed <code>.lic</code> file — activate it in Settings. Seat tiers: Standalone (1), Team (5), Large Team (25), Enterprise (custom). Deactivate a device before moving a seat.</p>
+
+        <h2 id="backup">5. Data backup</h2>
+        <ul>
+          <li>Export CSV regularly for portable backups.</li>
+          <li>Back up encrypted vault files from the app data directory when the vault is sealed.</li>
+          <li>Store passphrase and license file separately from the backup media.</li>
+          <li>Test restore on a spare machine before you need it.</li>
+        </ul>
+
+        <h2 id="faq">6. FAQ</h2>
+        <div class="faq">
+          <details>
+            <summary>Does Invoxa need the internet?</summary>
+            <p>No for core CRM and LAN sharing. Internet is only needed to download the app or complete a purchase.</p>
+          </details>
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>On the local machine (Host in intranet mode). Invoxa does not require uploading contacts to a cloud CRM.</p>
+          </details>
+          <details>
+            <summary>What if I forget the passphrase?</summary>
+            <p>Encrypted data cannot be recovered without the passphrase. Keep it in a password manager.</p>
+          </details>
+        </div>
+
+        <p>More answers on the <a href="/support.html">support page</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/"><img class="brand__mark" src="/img/logo.svg" width="32" height="32" alt="">Invoxa CRM</a>
+          <p>A fully offline, secure, lightweight CRM for small businesses.</p>
+        </div>
+        <div>
+          <h2>Product</h2>
+          <ul>
+            <li><a href="/features.html">Features</a></li>
+            <li><a href="/security.html">Security</a></li>
+            <li><a href="/pricing.html">Pricing</a></li>
+            <li><a href="/download.html">Download</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Resources</h2>
+          <ul>
+            <li><a href="/docs.html">Documentation</a></li>
+            <li><a href="/support.html">Support &amp; FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/privacy.html">Privacy policy</a></li>
+            <li><a href="/terms.html">Terms of use</a></li>
+            <li><a href="mailto:support@invoxatool.com">support@invoxatool.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Invoxa. All rights reserved.</p>
+        <p>invoxatool.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/main.js?v=20260717" defer></script>
+</body>
+</html>
