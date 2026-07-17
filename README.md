@@ -8,6 +8,8 @@ Support: support@invoxatool.com
 
 **Primary domain:** `www.invoxatool.com` (GitHub Pages). Point DNS `www` CNAME to `liluo293254.github.io`. Optionally redirect the apex `invoxatool.com` → `https://www.invoxatool.com`.
 
+**Repository:** use the `main` branch only (GitHub Pages source = `main` / root). Do not create extra branches.
+
 **Languages:** [English](#english-default) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Español](#español) · [Deutsch](#deutsch) · [Français](#français)
 
 ---
@@ -108,6 +110,8 @@ More: [Features](https://www.invoxatool.com/features.html) · [Security](https:/
 支持邮箱：support@invoxatool.com  
 
 **主域名：** `www.invoxatool.com`。DNS 将 `www` CNAME 到 `liluo293254.github.io`；建议将裸域 `invoxatool.com` 跳转到 www。
+
+**仓库分支：** 仅使用 `main`（GitHub Pages 发布源 = `main` / 根目录），勿另建分支。
 
 ### 软件特色
 
