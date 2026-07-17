@@ -3,8 +3,10 @@
 A fully offline, lightweight CRM for small businesses and freelancers.  
 **Your customer data stays on your devices.**
 
-Website: https://invoxatool.com/  
+Website: https://www.invoxatool.com/  
 Support: support@invoxatool.com
+
+**Primary domain:** `www.invoxatool.com` (GitHub Pages). Point DNS `www` CNAME to `liluo293254.github.io`. Optionally redirect the apex `invoxatool.com` → `https://www.invoxatool.com`.
 
 **Languages:** [English](#english-default) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Español](#español) · [Deutsch](#deutsch) · [Français](#français)
 
@@ -35,7 +37,7 @@ Trial (unlicensed): up to **10 customers** (CSV import counts).
 
 **Install & first launch**
 
-1. Download the installer for your OS from the [download page](https://invoxatool.com/download.html).
+1. Download the installer for your OS from the [download page](https://www.invoxatool.com/download.html).
 2. Install and open Invoxa CRM.
 3. Set a **vault passphrase** on first run (encryption is required — store it in a password manager).
 4. Unlock, then create customers and log follow-ups.
@@ -96,11 +98,16 @@ An optional 7-day window may apply for first-time digital license purchases (pay
 **Need help?**  
 Email support@invoxatool.com with your OS, app version, and steps to reproduce. Do not attach unencrypted customer databases.
 
-More: [Features](https://invoxatool.com/features.html) · [Security](https://invoxatool.com/security.html) · [Docs](https://invoxatool.com/docs.html) · [Support](https://invoxatool.com/support.html)
+More: [Features](https://www.invoxatool.com/features.html) · [Security](https://www.invoxatool.com/security.html) · [Docs](https://www.invoxatool.com/docs.html) · [Support](https://www.invoxatool.com/support.html)
 
 ---
 
 ## 简体中文
+
+官网：https://www.invoxatool.com/  
+支持邮箱：support@invoxatool.com  
+
+**主域名：** `www.invoxatool.com`。DNS 将 `www` CNAME 到 `liluo293254.github.io`；建议将裸域 `invoxatool.com` 跳转到 www。
 
 ### 软件特色
 
@@ -125,7 +132,7 @@ More: [Features](https://invoxatool.com/features.html) · [Security](https://inv
 
 **安装与首次启动**
 
-1. 从官网 [下载页](https://invoxatool.com/download.html) 获取安装包。
+1. 从官网 [下载页](https://www.invoxatool.com/download.html) 获取安装包。
 2. 安装并启动。
 3. 首次设置**保管库口令**（强制加密，请用密码管理器保存）。
 4. 解锁后即可创建客户与跟进记录。
@@ -184,7 +191,7 @@ More: [Features](https://invoxatool.com/features.html) · [Security](https://inv
 **如何求助？**  
 邮件 support@invoxatool.com，注明系统、版本与复现步骤；勿附未加密客户库。
 
-更多：[功能](https://invoxatool.com/features.html) · [安全](https://invoxatool.com/security.html) · [文档](https://invoxatool.com/docs.html) · [支持](https://invoxatool.com/support.html)
+更多：[功能](https://www.invoxatool.com/features.html) · [安全](https://www.invoxatool.com/security.html) · [文档](https://www.invoxatool.com/docs.html) · [支持](https://www.invoxatool.com/support.html)
 
 ---
 
@@ -213,7 +220,7 @@ More: [Features](https://invoxatool.com/features.html) · [Security](https://inv
 
 **安裝與首次啟動**
 
-1. 從官網 [下載頁](https://invoxatool.com/download.html) 取得安裝檔。
+1. 從官網 [下載頁](https://www.invoxatool.com/download.html) 取得安裝檔。
 2. 安裝並啟動。
 3. 首次設定**保管庫密碼**（強制加密，請用密碼管理工具保存）。
 4. 解鎖後即可建立客戶與跟進紀錄。
@@ -272,7 +279,7 @@ More: [Features](https://invoxatool.com/features.html) · [Security](https://inv
 **如何求助？**  
 寄信至 support@invoxatool.com，注明系統、版本與重現步驟；請勿附加未加密客戶庫。
 
-更多：[功能](https://invoxatool.com/features.html) · [安全](https://invoxatool.com/security.html) · [文件](https://invoxatool.com/docs.html) · [支援](https://invoxatool.com/support.html)
+更多：[功能](https://www.invoxatool.com/features.html) · [安全](https://www.invoxatool.com/security.html) · [文件](https://www.invoxatool.com/docs.html) · [支援](https://www.invoxatool.com/support.html)
 
 ---
 
@@ -301,7 +308,7 @@ Prueba sin licencia: hasta **10 clientes** (la importación CSV cuenta).
 
 **Instalación y primer inicio**
 
-1. Descarga el instalador desde la [página de descarga](https://invoxatool.com/download.html).
+1. Descarga el instalador desde la [página de descarga](https://www.invoxatool.com/download.html).
 2. Instala y abre Invoxa CRM.
 3. Define una **contraseña de bóveda** (cifrado obligatorio — guárdala en un gestor de contraseñas).
 4. Desbloquea y comienza a crear clientes.
@@ -360,7 +367,7 @@ Ventana opcional de 7 días en la primera compra digital (según el proveedor y 
 **Ayuda**  
 support@invoxatool.com — indica SO, versión y pasos. No envíes bases de clientes sin cifrar.
 
-Más: [Features](https://invoxatool.com/features.html) · [Security](https://invoxatool.com/security.html) · [Docs](https://invoxatool.com/docs.html) · [Support](https://invoxatool.com/support.html)
+Más: [Features](https://www.invoxatool.com/features.html) · [Security](https://www.invoxatool.com/security.html) · [Docs](https://www.invoxatool.com/docs.html) · [Support](https://www.invoxatool.com/support.html)
 
 ---
 
@@ -389,7 +396,7 @@ Test ohne Lizenz: bis **10 Kunden** (CSV-Import zählt).
 
 **Installation & erster Start**
 
-1. Installer von der [Download-Seite](https://invoxatool.com/download.html) holen.
+1. Installer von der [Download-Seite](https://www.invoxatool.com/download.html) holen.
 2. Installieren und starten.
 3. **Tresor-Passphrase** festlegen (Verschlüsselung ist Pflicht — Passwortmanager nutzen).
 4. Entsperren und Kunden anlegen.
@@ -448,7 +455,7 @@ Optional 7 Tage bei Erstkauf digitaler Lizenzen (Zahlungsanbieter/Recht). Order-
 **Hilfe**  
 support@invoxatool.com — OS, Version, Schritte angeben; keine unverschlüsselten Kundendatenbanken senden.
 
-Mehr: [Features](https://invoxatool.com/features.html) · [Security](https://invoxatool.com/security.html) · [Docs](https://invoxatool.com/docs.html) · [Support](https://invoxatool.com/support.html)
+Mehr: [Features](https://www.invoxatool.com/features.html) · [Security](https://www.invoxatool.com/security.html) · [Docs](https://www.invoxatool.com/docs.html) · [Support](https://www.invoxatool.com/support.html)
 
 ---
 
@@ -477,7 +484,7 @@ Essai sans licence : jusqu’à **10 clients** (l’import CSV compte).
 
 **Installation et premier lancement**
 
-1. Téléchargez l’installateur depuis la [page de téléchargement](https://invoxatool.com/download.html).
+1. Téléchargez l’installateur depuis la [page de téléchargement](https://www.invoxatool.com/download.html).
 2. Installez et ouvrez Invoxa CRM.
 3. Définissez une **phrase secrète du coffre** (chiffrement obligatoire — utilisez un gestionnaire de mots de passe).
 4. Déverrouillez, puis créez vos clients.
@@ -536,4 +543,4 @@ Fenêtre optionnelle de 7 jours pour un premier achat numérique (selon le prest
 **Aide**  
 support@invoxatool.com — précisez l’OS, la version et les étapes ; n’envoyez pas de bases clients non chiffrées.
 
-Plus : [Features](https://invoxatool.com/features.html) · [Security](https://invoxatool.com/security.html) · [Docs](https://invoxatool.com/docs.html) · [Support](https://invoxatool.com/support.html)
+Plus : [Features](https://www.invoxatool.com/features.html) · [Security](https://www.invoxatool.com/security.html) · [Docs](https://www.invoxatool.com/docs.html) · [Support](https://www.invoxatool.com/support.html)

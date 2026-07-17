@@ -1,5 +1,5 @@
 Contact: mailto:support@invoxatool.com
 Expires: 2027-07-17T00:00:00.000Z
 Preferred-Languages: en, zh-CN
-Canonical: https://invoxatool.com/.well-known/security.txt
-Policy: https://invoxatool.com/security.html
+Canonical: https://www.invoxatool.com/.well-known/security.txt
+Policy: https://www.invoxatool.com/security.html
